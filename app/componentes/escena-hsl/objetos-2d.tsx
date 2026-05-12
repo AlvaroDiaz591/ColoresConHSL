@@ -92,7 +92,7 @@ export function CuboPlano({
 
       <div className={estilos.escenarioFigura}>
         <div
-          aria-label="Cubo 2D con color configurable"
+          aria-label="Cuadrado 2D"
           className={estilos.cubo}
           role="img"
           style={construirEstiloCubo(tonoBase, saturacion, luminosidad)}
@@ -142,7 +142,7 @@ export function PiramidePlana({
 
       <div className={estilos.escenarioFigura}>
         <div
-          aria-label="Piramide 2D con color aleatorio"
+          aria-label="Triangulo 2D"
           className={estilos.piramide}
           role="img"
           style={construirEstiloPiramide(tonoBase, saturacion, luminosidad)}
